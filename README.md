@@ -86,7 +86,35 @@ java main.LibraryApp
 * UI interface
 * Multi-branch support
 
+Class Diagram:
 
++------------------+
+|      Book        |
++------------------+
+| id               |
+| title            |
+| author           |
+| isIssued         |
++------------------+
+
+        ↑
+        |
++------------------+
+|    Library       |
++------------------+
+| addBook()        |
+| issueBook()      |
+| returnBook()     |
++------------------+
+
+        ↑
+        |
++------------------+
+|     User         |
++------------------+
+| id               |
+| name             |
++------------------+
 ## Key Design Decisions
 
 - Used Loan class to track borrowing lifecycle
